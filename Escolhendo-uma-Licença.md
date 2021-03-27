@@ -1,0 +1,1 @@
+Utilizamos o [site](http://escolhaumalicenca.com.br/licencas/) para escolher a licença do repositório.
