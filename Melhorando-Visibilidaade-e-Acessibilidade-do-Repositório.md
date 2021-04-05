@@ -1,0 +1,7 @@
+Para melhorarmos a visibilidade e acessibilidade ao repositório do site, podemos seguir as dicas do próprio GitHub. Clicando na aba "Insights" e na seção "Community" (Comunidade), é mostrado o que falta para seu repositório ficar melhor visível e acessível a toda a comunidade:
+- Uma descrição sobre o repositório.
+- Um arquivo README contendo as informações de como utilizar o repositório.
+- Um código de conduta que os usuários do repositório devem seguir ([neste link](https://docs.github.com/pt/communities/setting-up-your-project-for-healthy-contributions/adding-a-code-of-conduct-to-your-project), o próprio GitHub da dica de como adicionar um código de conduta ao seu repositório).
+- Um arquivo de como contribuir com o repositório ([neste link](https://docs.github.com/pt/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors), o próprio GitHub da dica de como adicionar um arquivo de como contribuir ao seu repositório).
+- Uma licença ([nesta seção](https://github.com/PythonFloripa/pythonfloripa.github.io/wiki/Escolhendo-uma-Licença), mostramos como escolher uma licença para seu repositório).
+- Modelos de problemas e PRs ([neste link](https://docs.github.com/pt/github/building-a-strong-community/creating-a-pull-request-template-for-your-repository), o próprio GitHub da dica de como adicionar modelos de problema e PR ao seu repositório).
