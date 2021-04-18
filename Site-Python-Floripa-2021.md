@@ -30,7 +30,8 @@ nikola new_page ./pages/nome-da-pagina/nome-da-pagina.md
 ```
 Configure o arquivo `.meta` (caso o comando ou arquivo `conf.py` tenha especificado a criação de dois arquivos), ou do cabeçalho do arquivo. Para seguir nossso padrão, faça os seguintes passos: 
 - insira uma descrição; 
-- apaga tag e link e mude o slug para ../slug
+- apaga tag e link;
+- mude o slug para ../slug
 - adicione o caminho e o título da página na variável `NAVIGATION_LINKS`, no arquivo `conf.py`, seguindo o padrão 
 ```
 ('/nome/', 'título'),
